@@ -1,0 +1,14 @@
+{
+	"name": "h3-equipment",
+	"version": "1.0.0",
+	"title": "H3x Equipment",
+	"author": "hex3",
+	"factorio_version": "2.1",
+	"dependencies":
+	[
+		"base >= 2.0",
+		"?MilitaryMK2SciencePack",
+		"?h3-poison-capsule-mk2"
+	],
+	"description": "Adds a selection of custom equipment focused on utility."
+}
